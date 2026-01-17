@@ -1,0 +1,8 @@
+profile two { 
+	output DVI-I-1 'Dell Inc. DELL P2212H V0VCM31M15TU' enable mode 1920x1080@60 position 1920,0
+	output HDMI-A-3 'Eizo Nanao Corporation EV2450 61368040' enable mode 1920x1080@60 position 0,0
+}
+
+profile default {
+	output DVI-I-1 'Dell Inc. DELL P2212H V0VCM31M15TU' enable
+}
